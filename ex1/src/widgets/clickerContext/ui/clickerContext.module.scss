@@ -1,0 +1,147 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+
+  width: 520px;
+  padding: 22px 18px;
+
+  /* Византия: порфира + золото + лазурь */
+  background:
+    radial-gradient(
+      900px 420px at 15% 0%,
+      rgba(255, 214, 140, 0.14),
+      transparent 60%
+    ),
+    radial-gradient(
+      700px 380px at 85% 10%,
+      rgba(90, 160, 255, 0.1),
+      transparent 60%
+    ),
+    linear-gradient(180deg, #1a0b22, #07060b);
+
+  border: 1px solid rgba(255, 214, 140, 0.2);
+  border-radius: 18px;
+  box-shadow:
+    0 12px 40px rgba(0, 0, 0, 0.52),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+
+  &Return {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 170px;
+    height: 50px;
+
+    border: 1px solid rgba(255, 214, 140, 0.36);
+    border-radius: 10px;
+
+    font-size: 14px;
+    font-weight: 900;
+
+    color: rgba(255, 214, 140, 0.92);
+    text-shadow: 0 8px 20px rgba(0, 0, 0, 0.7);
+
+    cursor: pointer;
+    transition: 0.3s ease;
+
+    background:
+      radial-gradient(
+        520px 220px at 25% 0%,
+        rgba(255, 214, 140, 0.12),
+        transparent 60%
+      ),
+      linear-gradient(180deg, rgba(0, 0, 0, 0.18), rgba(0, 0, 0, 0.36));
+
+    &:hover {
+      scale: 1.05;
+    }
+  }
+
+  &Title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    padding: 10px 14px;
+
+    font-size: 28px;
+    font-weight: 900;
+
+    color: rgba(240, 228, 255, 0.95);
+    text-shadow: 0 8px 20px rgba(0, 0, 0, 0.7);
+
+    background:
+      radial-gradient(
+        520px 220px at 25% 0%,
+        rgba(160, 120, 255, 0.12),
+        transparent 60%
+      ),
+      linear-gradient(180deg, rgba(0, 0, 0, 0.18), rgba(0, 0, 0, 0.36));
+
+    border: 1px solid rgba(255, 214, 140, 0.18);
+    border-radius: 14px;
+  }
+
+  &Button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    width: 320px;
+    height: 60px;
+
+    font-size: 14px;
+    font-weight: 900;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+
+    color: rgba(10, 8, 14, 0.95);
+
+    background:
+      radial-gradient(
+        900px 360px at 20% 0%,
+        rgba(255, 255, 255, 0.28),
+        transparent 55%
+      ),
+      linear-gradient(145deg, #ffd787, #6a2aa6);
+
+    border: 1px solid rgba(255, 214, 140, 0.34);
+    border-radius: 16px;
+    cursor: pointer;
+
+    box-shadow:
+      0 14px 28px rgba(0, 0, 0, 0.42),
+      inset 0 1px 0 rgba(255, 255, 255, 0.28);
+
+    transition:
+      transform 0.18s ease,
+      filter 0.18s ease,
+      box-shadow 0.18s ease;
+
+    &:hover {
+      transform: translateY(-1px) scale(1.02);
+      filter: brightness(1.04);
+      box-shadow:
+        0 18px 34px rgba(0, 0, 0, 0.46),
+        inset 0 1px 0 rgba(255, 255, 255, 0.3);
+    }
+
+    &:active {
+      transform: translateY(1px) scale(0.99);
+      filter: brightness(0.98);
+      box-shadow:
+        0 10px 22px rgba(0, 0, 0, 0.4),
+        inset 0 1px 0 rgba(255, 255, 255, 0.2);
+    }
+
+    &:focus-visible {
+      outline: 2px solid rgba(255, 214, 140, 0.5);
+      outline-offset: 3px;
+    }
+  }
+}

@@ -1,0 +1,143 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+
+  width: 520px;
+  padding: 22px 18px;
+
+  background:
+    radial-gradient(
+      900px 420px at 15% 0%,
+      rgba(255, 225, 160, 0.18),
+      transparent 60%
+    ),
+    radial-gradient(
+      700px 380px at 85% 10%,
+      rgba(255, 160, 120, 0.1),
+      transparent 60%
+    ),
+    linear-gradient(180deg, #20150c, #140d07);
+
+  border: 1px solid rgba(255, 206, 120, 0.22);
+  border-radius: 18px;
+  box-shadow:
+    0 12px 40px rgba(0, 0, 0, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+
+  &Return {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 150px;
+    height: 50px;
+    border: 1px solid rgba(255, 206, 120, 0.42);
+    font-size: 14px;
+    font-weight: 900;
+
+    color: rgba(255, 208, 120, 0.95);
+    text-shadow: 0 8px 20px rgba(0, 0, 0, 0.65);
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s ease;
+
+    background:
+      radial-gradient(
+        520px 220px at 25% 0%,
+        rgba(255, 220, 160, 0.16),
+        transparent 60%
+      ),
+      linear-gradient(180deg, rgba(0, 0, 0, 0.18), rgba(0, 0, 0, 0.32));
+
+    &:hover {
+      scale: 1.05;
+    }
+  }
+
+  &Title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    padding: 10px 14px;
+
+    font-size: 28px;
+    font-weight: 900;
+
+    color: rgba(255, 208, 120, 0.95);
+    text-shadow: 0 8px 20px rgba(0, 0, 0, 0.65);
+
+    background:
+      radial-gradient(
+        520px 220px at 25% 0%,
+        rgba(255, 220, 160, 0.16),
+        transparent 60%
+      ),
+      linear-gradient(180deg, rgba(0, 0, 0, 0.18), rgba(0, 0, 0, 0.32));
+
+    border: 1px solid rgba(255, 206, 120, 0.22);
+    border-radius: 14px;
+  }
+
+  &Button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    width: 320px;
+    height: 60px;
+
+    font-size: 14px;
+    font-weight: 900;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+
+    color: rgba(20, 13, 7, 0.95);
+
+    background:
+      radial-gradient(
+        900px 360px at 20% 0%,
+        rgba(255, 255, 255, 0.3),
+        transparent 55%
+      ),
+      linear-gradient(145deg, #f1c46a, #b17b1c);
+
+    border: 1px solid rgba(255, 206, 120, 0.42);
+    border-radius: 16px;
+    cursor: pointer;
+
+    box-shadow:
+      0 14px 28px rgba(0, 0, 0, 0.38),
+      inset 0 1px 0 rgba(255, 255, 255, 0.32);
+
+    transition:
+      transform 0.18s ease,
+      filter 0.18s ease,
+      box-shadow 0.18s ease;
+
+    &:hover {
+      transform: translateY(-1px) scale(1.02);
+      filter: brightness(1.03);
+      box-shadow:
+        0 18px 34px rgba(0, 0, 0, 0.42),
+        inset 0 1px 0 rgba(255, 255, 255, 0.34);
+    }
+
+    &:active {
+      transform: translateY(1px) scale(0.99);
+      filter: brightness(0.98);
+      box-shadow:
+        0 10px 22px rgba(0, 0, 0, 0.38),
+        inset 0 1px 0 rgba(255, 255, 255, 0.22);
+    }
+
+    &:focus-visible {
+      outline: 2px solid rgba(255, 206, 120, 0.55);
+      outline-offset: 3px;
+    }
+  }
+}

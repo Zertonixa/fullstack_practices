@@ -1,0 +1,51 @@
+.redux {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  padding: 10px 14px;
+
+  font-size: 28px;
+  font-weight: 900;
+
+  color: rgba(255, 208, 120, 0.95);
+  text-shadow: 0 8px 20px rgba(0, 0, 0, 0.65);
+
+  background:
+    radial-gradient(
+      520px 220px at 25% 0%,
+      rgba(255, 220, 160, 0.16),
+      transparent 60%
+    ),
+    linear-gradient(180deg, rgba(0, 0, 0, 0.18), rgba(0, 0, 0, 0.32));
+
+  border: 1px solid rgba(255, 206, 120, 0.22);
+  border-radius: 14px;
+}
+
+.context {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  padding: 10px 14px;
+
+  font-size: 28px;
+  font-weight: 900;
+
+  color: rgba(240, 228, 255, 0.95);
+  text-shadow: 0 8px 20px rgba(0, 0, 0, 0.7);
+
+  background:
+    radial-gradient(
+      520px 220px at 25% 0%,
+      rgba(160, 120, 255, 0.12),
+      transparent 60%
+    ),
+    linear-gradient(180deg, rgba(0, 0, 0, 0.18), rgba(0, 0, 0, 0.36));
+
+  border: 1px solid rgba(255, 214, 140, 0.18);
+  border-radius: 14px;
+}

@@ -1,0 +1,37 @@
+.container {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 40px;
+
+  &Title {
+    font-size: 32px;
+    font-weight: bold;
+    color: rgba(255, 208, 120, 0.95);
+    text-shadow: 0 8px 20px rgba(0, 0, 0, 0.65);
+  }
+
+  &Button {
+    border: 1px solid rgba(255, 206, 120, 0.42);
+    font-size: 14px;
+    font-weight: 900;
+    width: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 75px;
+    background-color: #6e692a;
+    color: rgba(255, 208, 120, 0.95);
+    text-shadow: 0 8px 20px rgba(0, 0, 0, 0.65);
+    border-radius: 10px;
+    transition: 0.3s ease;
+    cursor: pointer;
+
+    &:hover {
+      scale: 1.05;
+    }
+  }
+}

@@ -1,0 +1,83 @@
+.container {
+  width: 100vw;
+  height: 100vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+
+  &Button {
+    width: 320px;
+    height: 70px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 16px;
+    font-size: 16px;
+    font-weight: 900;
+
+    transition: all 0.25s ease;
+    cursor: pointer;
+
+    &Context {
+      color: rgba(35, 31, 43, 0.95);
+
+      background:
+        radial-gradient(
+          900px 360px at 20% 0%,
+          rgba(255, 255, 255, 0.3),
+          transparent 55%
+        ),
+        linear-gradient(145deg, #ffd787, #6a2aa6);
+
+      border: 1px solid rgba(255, 214, 140, 0.45);
+
+      box-shadow:
+        0 16px 32px rgba(0, 0, 0, 0.45),
+        inset 0 1px 0 rgba(255, 255, 255, 0.25);
+
+      &:hover {
+        transform: translateY(-2px) scale(1.05);
+        box-shadow:
+          0 22px 40px rgba(0, 0, 0, 0.5),
+          inset 0 1px 0 rgba(255, 255, 255, 0.3);
+      }
+
+      &:active {
+        transform: translateY(1px) scale(0.98);
+      }
+    }
+
+    &Redux {
+      color: rgba(69, 40, 22, 0.95);
+
+      background:
+        radial-gradient(
+          900px 360px at 20% 0%,
+          rgba(255, 255, 255, 0.3),
+          transparent 55%
+        ),
+        linear-gradient(145deg, #f1c46a, #b17b1c);
+
+      border: 1px solid rgba(255, 206, 120, 0.5);
+
+      box-shadow:
+        0 16px 32px rgba(0, 0, 0, 0.42),
+        inset 0 1px 0 rgba(255, 255, 255, 0.32);
+
+      &:hover {
+        transform: translateY(-2px) scale(1.05);
+        box-shadow:
+          0 22px 40px rgba(0, 0, 0, 0.48),
+          inset 0 1px 0 rgba(255, 255, 255, 0.35);
+      }
+
+      &:active {
+        transform: translateY(1px) scale(0.98);
+      }
+    }
+  }
+}

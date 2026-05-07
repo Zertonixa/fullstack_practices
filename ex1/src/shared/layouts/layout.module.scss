@@ -1,0 +1,32 @@
+.container {
+  min-width: 100vw;
+  min-height: 100vh;
+  display: grid;
+  overflow-x: hidden;
+
+  /* base */
+  --background: #2c2e31;
+  --surface: #1a1f24;
+  --surface-secondary: #222830;
+
+  /* borders */
+  --border: #2f363d;
+  --border-muted: #252b31;
+
+  /* brand / accent */
+  --accent: #2db6b0;
+  --accent-hover: #38c9c2;
+  --accent-glow: rgba(45, 182, 176, 0.35);
+
+  /* semantic */
+  --success: #22c55e;
+  --error: #ef4444;
+  --warning: #f59e0b;
+
+  /* text */
+  --text-primary: #e6edf3;
+  --text-secondary: #9aa4ad;
+  --text-muted: #6b7280;
+
+  background-color: var(--background);
+}

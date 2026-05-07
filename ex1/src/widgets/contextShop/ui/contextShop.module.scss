@@ -1,0 +1,211 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  width: min(980px, 100%);
+  margin: 0 auto;
+  padding: 18px;
+
+  /* Византия: порфира + золото + холодная лазурь */
+  background:
+    radial-gradient(
+      1200px 520px at 10% 0%,
+      rgba(255, 215, 140, 0.16),
+      transparent 60%
+    ),
+    radial-gradient(
+      900px 420px at 90% 10%,
+      rgba(90, 160, 255, 0.1),
+      transparent 60%
+    ),
+    linear-gradient(180deg, #1a0b22, #07060b);
+
+  border: 1px solid rgba(255, 214, 140, 0.2);
+  border-radius: 18px;
+  box-shadow:
+    0 12px 40px rgba(0, 0, 0, 0.5),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+
+  &Header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+
+    padding: 14px;
+
+    background:
+      linear-gradient(180deg, rgba(255, 215, 140, 0.07), transparent 70%),
+      radial-gradient(
+        520px 220px at 30% 0%,
+        rgba(160, 120, 255, 0.1),
+        transparent 60%
+      );
+
+    border: 1px solid rgba(255, 214, 140, 0.16);
+    border-radius: 14px;
+
+    &Text {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+
+      font-size: 12px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: rgba(255, 226, 170, 0.72);
+
+      &Title {
+        font-size: 24px;
+        font-weight: 800;
+        letter-spacing: normal;
+        text-transform: none;
+        color: rgba(240, 228, 255, 0.95);
+        text-shadow: 0 6px 20px rgba(0, 0, 0, 0.65);
+      }
+    }
+
+    &Money {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 8px;
+
+      padding: 10px 12px;
+
+      font-size: 12px;
+      color: rgba(255, 226, 170, 0.75);
+
+      background:
+        radial-gradient(
+          500px 220px at 20% 0%,
+          rgba(255, 215, 140, 0.12),
+          transparent 60%
+        ),
+        linear-gradient(180deg, rgba(7, 6, 11, 0.2), rgba(7, 6, 11, 0.7));
+
+      border: 1px solid rgba(255, 214, 140, 0.2);
+      border-radius: 12px;
+
+      &Self {
+        font-size: 18px;
+        font-weight: 900;
+        color: rgba(255, 214, 140, 0.95);
+        text-shadow: 0 6px 16px rgba(0, 0, 0, 0.6);
+      }
+    }
+  }
+
+  &Shop {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(220px, 1fr));
+    gap: 14px;
+
+    @media (max-width: 740px) {
+      grid-template-columns: 1fr;
+    }
+
+    &Item {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding: 14px;
+
+      background:
+        radial-gradient(
+          900px 360px at 20% 0%,
+          rgba(220, 200, 255, 0.1),
+          transparent 60%
+        ),
+        linear-gradient(180deg, rgba(255, 215, 140, 0.04), rgba(0, 0, 0, 0.14));
+
+      border: 1px solid rgba(255, 214, 140, 0.18);
+      border-radius: 16px;
+      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.4);
+
+      &Title {
+        font-size: 16px;
+        font-weight: 800;
+        color: rgba(240, 228, 255, 0.92);
+      }
+
+      &Description {
+        font-size: 12px;
+        line-height: 1.35;
+        color: rgba(255, 226, 170, 0.66);
+      }
+
+      &Info {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+
+        padding: 10px 12px;
+
+        font-size: 12px;
+        color: rgba(230, 210, 255, 0.65);
+
+        background: linear-gradient(
+          180deg,
+          rgba(0, 0, 0, 0.16),
+          rgba(0, 0, 0, 0.26)
+        );
+        border: 1px dashed rgba(255, 214, 140, 0.22);
+        border-radius: 12px;
+
+        &Title {
+          font-size: 14px;
+          font-weight: 900;
+          color: rgba(255, 214, 140, 0.95);
+          white-space: nowrap;
+        }
+
+        &Button {
+          display: inline-flex;
+          align-items: center;
+          justify-content: center;
+          gap: 10px;
+
+          height: 54px;
+          width: 100%;
+
+          font-size: 13px;
+          font-weight: 900;
+          letter-spacing: 0.02em;
+
+          color: rgba(10, 8, 14, 0.95);
+
+          background:
+            radial-gradient(
+              900px 360px at 20% 0%,
+              rgba(255, 255, 255, 0.3),
+              transparent 55%
+            ),
+            linear-gradient(145deg, #ffd787, #6a2aa6);
+
+          border: 1px solid rgba(255, 214, 140, 0.36);
+          border-radius: 14px;
+          cursor: pointer;
+
+          box-shadow:
+            0 12px 26px rgba(0, 0, 0, 0.4),
+            inset 0 1px 0 rgba(255, 255, 255, 0.3);
+
+          transition:
+            transform 0.18s ease,
+            filter 0.18s ease;
+
+          &:hover {
+            transform: translateY(-1px) scale(1.01);
+            filter: brightness(1.04);
+          }
+
+          &:active {
+            transform: translateY(1px) scale(0.99);
+            filter: brightness(0.98);
+          }
+        }
+      }
+    }
+  }
+}
